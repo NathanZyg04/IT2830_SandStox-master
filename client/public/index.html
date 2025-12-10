@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="SandStox - practice stock trading with virtual cash"
+    />
+    <title>SandStox</title>
+
+    <!--
+      leaving this here as a note:
+
+      the old version:
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Stock Portfolio</title>
+        <link rel="stylesheet" href="styles.css" />
+
+      React is handling styles and layout now via src/index.css / components,
+      so we don't actually load that styles.css file anymore.
+    -->
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+
+    <div id="root"></div>
+
+    <!--
+      ===== portfolio prototype =====
+
+      this is the original plain HTML version of the portfolio page.
+      it's commented out so the browser doesn't render it directly anymore,
+      but the React components reuse the same structure/classes.
+
+      <div class="portfolio">
+        <div class="header">
+          <h1>Portfolio</h1>
+          <div class="summary">
+            <span>Total positions: 8</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <table class="table" role="table" aria-label="Stock portfolio">
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Qty</th>
+                <th>Price paid</th>
+                <th>Last price</th>
+                <th>Day's chg</th>
+                <th>P/L</th>
+                <th>P/L %</th>
+                <th>Mkt value (USD)</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- rows would have gone here in the static version -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    -->
+  </body>
+</html>

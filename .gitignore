@@ -1,0 +1,21 @@
+# Node
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Env files
+.env
+server/.env
+client/.env
+
+# React
+client/build/
+client/.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store

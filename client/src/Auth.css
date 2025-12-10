@@ -1,0 +1,95 @@
+/* Full-page wrapper to match the dark theme */
+.auth-wrapper {
+  height: 100vh;
+  width: 100%;
+  background-color: #282c34; /* Same as App-header */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Elegant card with slight glow to match blue theme */
+.auth-card {
+  background: #1f242d;
+  padding: 40px;
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(97, 218, 251, 0.15);
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+.auth-card h2 {
+  margin-bottom: 25px;
+  color: #61dafb; /* React Blue Accent */
+  font-weight: 600;
+}
+
+/* Input label & container */
+.input-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #cfd3db;
+}
+
+/* Dark-themed input fields */
+.auth-card input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #3a3f47;
+  background-color: #2b313a;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 15px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Glow focus effect */
+.auth-card input:focus {
+  outline: none;
+  border-color: #61dafb;
+  box-shadow: 0 0 6px rgba(97, 218, 251, 0.4);
+}
+
+/* Primary Button - React Blue */
+.primary-btn {
+  width: 100%;
+  padding: 10px 0;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 6px;
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 18px;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+
+.primary-btn:hover {
+  background-color: #4fc3e8;
+}
+
+/* Secondary Button - Dark Neutral */
+.secondary-btn {
+  width: 100%;
+  padding: 10px 0;
+  background-color: #3a4049;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.25s ease;
+}
+
+.secondary-btn:hover {
+  background-color: #4a525d;
+}
